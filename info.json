@@ -1,0 +1,15 @@
+{
+  "name": "surstromming",
+  "version": "0.1.0",
+  "title": "Surströmming",
+  "author": "djfariel",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0",
+    "space-age",
+    "pelagos"
+  ],
+  "description": "The fuel so powerful, your biochamber will ask you to open a window. Surströmming turns Pelagos fermented fish into a 10 MJ premium fuel for biochambers, captive spawners, and every nutrient- or food-fed machine in your modpack. Feed the machine. Fear the aroma. Finish the planet.",
+  "space_travel_required": true,
+  "spoiling_required": true
+}

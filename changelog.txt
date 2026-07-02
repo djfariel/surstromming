@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-07-01
+  Features:
+    - Introduced the Surströmming fuel category for Pelagos fermented fish (10 MJ).
+    - Nutrient-fed and food-fed burners from Pelagos and other mods accept Surströmming fuel.
